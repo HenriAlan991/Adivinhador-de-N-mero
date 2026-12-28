@@ -1,7 +1,7 @@
 *{
     padding: 0;
     margin: 0;
-    font-family: Helvetica;
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
 }
 :root{
     --backgroundColor: rgb(243,245,249);
@@ -11,11 +11,15 @@
     --instrucao: rgb(74,89,112);
     --borderInput: rgb(163, 175, 194);
     --botao: rgb(29, 83, 219);
-    --fundoFooter: rgb(240, 244, 251);
+    --fundoFooter: rgb(218, 232, 255);
 
     --largura: 32vw;
     --altura: 72vh;
 }
+.instrucao{
+    color: var(--instrucao);
+}
+
 body{
     display: flex;
     min-height: 98vh;
@@ -26,28 +30,74 @@ body{
 .wrapper{
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: space-around;
+    background-color: var(--corFundoMain);
     
-    
-    
-    
-    background-color: rgb(163, 175, 194);
-    height: var(--altura);
-    width: var(--largura)
+    overflow-y: auto;
+    width: var(--largura);
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+    border-radius: 8px;
 }
 header,main,footer{
     margin-left: 1.5vw;
 }
+header{
+    margin-left: 1.75vw;
+}
+h1{
+    margin: 25px 0 5px;
+}
 h2{
     font-weight: normal;
+    font-size: 2.5vh;
+    width: 90%;
+    margin: 0px 0px 20px;
+    
 }
 label{
+    display: inline-block;
     font-weight: bold;
+    margin: 0.33vw;
+    font-size: 15px;
+    padding-bottom: 1vh;
+    
+}
+input{
+    width: 95%;
+    margin: 0 auto;
+    border-radius: 12px;
+    border: 1px solid var(--borderInput);
+    height: 48px;
+    box-sizing: border-box;
+    padding-left: 12px;
+    
+}
+input::placeholder{
+    
+    font-size: 14px;
 }
 #inputButton{
     width: 95%;
-    margin: 0 auto;
+    margin: 12px auto;
     background-color: var(--botao);
     border: 0;
     color: white;
+    border-radius: 12px;
+    padding: 13.5px 12px;
+    transition: background-color 0.1s;
+    font-size: 2.8vh;
+}
+#inputButton:hover{
+    background-color: rgb(17, 72, 212);
+}
+#inputButton:active{
+    background-color: rgb(18, 85, 255);
+}
+footer{
+    background-color: var(--fundoFooter);
+    padding: 12px;
+    border-radius: 8px;
+    width: 85%;
+    margin: 25px auto;
+    
 }
