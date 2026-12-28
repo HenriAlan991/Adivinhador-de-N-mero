@@ -31,13 +31,13 @@ function exibirDados(){
 
     if(rRes){
         if(rNum > numeroSecreto){
-            window.alert(`O Número ${rNum} é maior que o número secreto!`)
+            result.textContent = `O Número ${rNum} é maior que o número secreto!`
         }
         else if(rNum < numeroSecreto){
-            window.alert(`O Número ${rNum} é menor que o número secreto!`)
+            result.textContent = `O Número ${rNum} é menor que o número secreto!`
         }
         else{
-            window.alert(`Você acertou o número secreto, ${numeroSecreto}, Parabéns!`)
+            result.textContent = `Você acertou o número secreto, ${numeroSecreto}, Parabéns!`
         }
     }
     else{
