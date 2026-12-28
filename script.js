@@ -17,7 +17,7 @@ function validarDados(){
     numero = receberDados()
     if(numero <= 0 || numero > 100){
         window.alert("Digite um número entre 1 e 100!")
-        return [numero, false]
+        return [numer, false]
         
     }
     else{
